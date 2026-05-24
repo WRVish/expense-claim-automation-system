@@ -1,0 +1,23 @@
+# Exclude promotional posts folder
+/posts/
+
+# Exclude node packages
+node_modules/
+**/node_modules/
+
+# Exclude SPFx temporary files and compiled outputs
+/expense_claim_webpart/lib/
+/expense_claim_webpart/lib-commonjs/
+/expense_claim_webpart/temp/
+/expense_claim_webpart/dist/
+/expense_claim_webpart/release/
+
+# Exclude solution debug outputs, but keep final sppkg solution files
+/expense_claim_webpart/sharepoint/solution/
+/expense_claim_webpart/sharepoint/debug/
+/expense_claim_webpart/*.log
+!/**/*.sppkg
+
+# OS temporary files
+.DS_Store
+Thumbs.db

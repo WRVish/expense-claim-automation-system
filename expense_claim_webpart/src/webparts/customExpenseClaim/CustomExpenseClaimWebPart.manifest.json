@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "a9033cd5-bc44-482a-a532-6cf557fa66c3",
+  "alias": "CustomExpenseClaimWebPart",
+  "componentType": "WebPart",
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f71",
+    "group": { "default": "Under Development" },
+    "title": { "default": "Custom Expense Claim" },
+    "description": { "default": "Unified dynamic Form to submit Expense Claims and Details." },
+    "officeFabricIconFontName": "PageLink",
+    "properties": {
+      "parentListId": "",
+      "childListId": "",
+      "parentTitleColumn": "Title",
+      "parentClaimIdColumn": "ClaimID",
+      "parentEmployeeNameColumn": "EmployeeName",
+      "parentEmployeeEmailColumn": "EmployeeEmail",
+      "parentSubmissionTypeColumn": "SubmissionType",
+      "parentClaimStatusColumn": "ClaimStatus",
+      "parentTotalAmountColumn": "TotalAmount",
+      "parentSubmissionDateColumn": "SubmissionDate",
+      "showParentTitle": true,
+      "showParentSubmissionType": true,
+      "defaultClaimStatus": "Submitted",
+      "defaultSubmissionType": "Online",
+      "childTitleColumn": "Title",
+      "childParentIdColumn": "ExpenseClaim",
+      "childClaimIdColumn": "ClaimID",
+      "childExpenseDateColumn": "ExpenseDate",
+      "childCategoryColumn": "Category",
+      "childDescriptionColumn": "Description",
+      "childAmountColumn": "Amount",
+      "showChildDescription": true,
+      "showChildCategory": true,
+      "showChildExpenseDate": true
+    }
+  }]
+}

@@ -178,3 +178,7 @@ To deploy this workflow, your corporate tenant environment must satisfy the foll
 1.  **SharePoint Setup:** Build the four lists and one library using the exact names, field types, and parameters listed in the schemas above.
 2.  **Configuration:** Create a single record in the `Admin Options` list with your corporate metadata and accounting email addresses.
 3.  **Flow Implementation:** Follow the step-by-step assembly instructions in [Step-by-Step-guide.md](./Step-by-Step-guide.md) to build the Power Automate pipeline, configure approval matrices, implement the HTML template layout, and set up error-handling scopes.
+
+---
+
+By **Vishnuprasad WR** · 🌐 [wrvishnu.com](https://www.wrvishnu.com)
